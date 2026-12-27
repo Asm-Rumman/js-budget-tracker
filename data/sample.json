@@ -1,0 +1,9 @@
+{
+  "entries": [
+    { "id": 1, "type": "income", "cents": 120000, "category": "income", "date": "2026-12-01", "note": "stipend" },
+    { "id": 2, "type": "expense", "cents": 45000, "category": "rent", "date": "2026-12-02", "note": "room" },
+    { "id": 3, "type": "expense", "cents": 8250, "category": "food", "date": "2026-12-05", "note": "groceries" },
+    { "id": 4, "type": "expense", "cents": 3000, "category": "transport", "date": "2026-12-06", "note": "bus pass" },
+    { "id": 5, "type": "expense", "cents": 1575, "category": "food", "date": "2026-12-09", "note": "lunch" }
+  ]
+}
