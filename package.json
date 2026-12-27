@@ -1,0 +1,13 @@
+{
+  "name": "js-budget-tracker",
+  "version": "0.1.0",
+  "description": "Command line budget tracker with categories, monthly reports and JSON storage",
+  "main": "src/ledger.js",
+  "bin": { "budget": "src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
